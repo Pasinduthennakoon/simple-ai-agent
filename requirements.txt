@@ -1,0 +1,8 @@
+langchain
+langchain-openai
+langchain-community
+fastapi
+python-dotenv
+wikipedia
+duckduckgo-search
+ddgs
